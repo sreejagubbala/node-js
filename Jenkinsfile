@@ -5,7 +5,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                git url: 'https://github.com/sreeja-creator-ai/node-js.git', branch: 'main'
+                git url: 'https://github.com/sreejagubbala/node-js.git', branch: 'main'
             }
         }
 
@@ -20,7 +20,7 @@ pipeline {
         stage('Run Docker Container') {
             steps {
                 script {
-                    docker.image('node-app').run('-p 3000:3000')
+                    docker.image('node-app').run('-p 5000:5000')
                 }
             }
         }

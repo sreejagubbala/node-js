@@ -6,8 +6,8 @@ FROM node:20
 WORKDIR /usr/src/app
 
 # Copy package.json and install dependencies
-COPY package.json ./
-RUN npm install
+COPY package*.json ./
+RUN npm ci --omit=dev
 
 # Copy the rest of the app
 COPY . .
